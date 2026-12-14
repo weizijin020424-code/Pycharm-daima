@@ -1,0 +1,9 @@
+
+自动登陆成功，token:eyJhbGciOiJIUzUxMiJ9.eyJsb2dpb...
+创建课程成功，课程ID: 70192
+ 修改课程 id=70192
+  新名称=修改后的课程_1797219320，新价格=999
+====== 实际的请求URL: https://kdtx-test.itheima.net/api/clues/course
+====== 实际发出的请求体: b'{"id": 70192, "name": "\\u4fee\\u6539\\u540e\\u7684\\u8bfe\\u7a0b_1797219320", "subject": "6", "price": 999, "applicablePerson": "2", "info": "\\u5df2\\u4fee\\u6539"}'
+    修改成功
+    验证通过：名称=修改后的课程_1797219320，价格=999

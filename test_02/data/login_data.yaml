@@ -1,0 +1,40 @@
+# 登录接口测试数据
+# password 使用 ${PASSWORD} 占位符，运行时从 config/config.ini 读取替换，避免明文存放
+# 字段名必须和 test/test_login_data_driven.py 里的取值保持一致：
+#   description / expected_code / expected_msg / code_type（correct 或 wrong）
+login_test_data:
+  - id: TC_LOGIN_001
+    description: 正确的用户名+正确的密码
+    username: admin
+    password: ${PASSWORD}
+    code_type: correct
+    expected_code: 200
+    expected_msg: 操作成功
+    check_token: true
+
+  - id: TC_LOGIN_002
+    description: 错误的用户名+正确的密码
+    username: admin_123
+    password: ${PASSWORD}
+    code_type: correct
+    expected_code: 500
+    expected_msg: 用户不存在/密码错误
+    check_token: false
+
+  - id: TC_LOGIN_003
+    description: 正确的用户名+错误的密码
+    username: admin
+    password: wrong_password_123
+    code_type: correct
+    expected_code: 500
+    expected_msg: 用户不存在/密码错误
+    check_token: false
+
+  - id: TC_LOGIN_004
+    description: 正确的用户名+正确的密码+错误的验证码
+    username: admin
+    password: ${PASSWORD}
+    code_type: wrong
+    expected_code: 500
+    expected_msg: 验证码错误
+    check_token: false

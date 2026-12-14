@@ -1,0 +1,10 @@
+
+自动登陆成功，token:eyJhbGciOiJIUzUxMiJ9.eyJsb2dpb...
+
+============================================================
+请求参数：{'name': '自动化测试实战课11797219297', 'subject': '6', 'price': 888, 'applicableperson': '2', 'info': '从零开始学自动化测试'}
+响应数据：{'msg': '操作成功', 'code': 200}
+✅ 断言通过: code=200, msg=操作成功
+列表数据：{'total': 1, 'rows': [{'createTime': '2026-12-14 03:35:04', 'id': 70186, 'name': '自动化测试实战课11797219297', 'code': 'k7hp8mvn', 'subject': '6', 'price': 888, 'applicablePerson': '2', 'info': '从零开始学自动化测试', 'isDelete': 0}], 'code': 200, 'msg': '查询成功'}
+✅ 验证通过: 课程已存在，ID=70186
+✅ 用例 TEST_COURSE_ADD_001 通过!

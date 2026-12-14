@@ -1,0 +1,1 @@
+{"uuid": "d0df3fa2-b7bb-499a-ad21-0b351247885d", "children": ["8a2c6a75-0bdf-4096-a810-0d1f2645076b"], "befores": [{"name": "captcha_client", "status": "passed", "start": 1797219308727, "stop": 1797219309583}], "afters": [{"name": "captcha_client::<lambda>", "start": 1797219309864}], "start": 1797219308727, "stop": 1797219309864}

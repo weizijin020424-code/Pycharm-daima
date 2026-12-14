@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="PYTHON_MODULE" version="4">
+  <component name="NewModuleRootManager">
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/Python进阶/day08/douban_top250" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Python进阶/day08/douban_top250/douban_top250" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Python进阶/day08/quote_spider" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Python进阶/day08/quote_spider/quote_spider" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Python进阶/day08/quotes_spider" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Python进阶/day08/quotes_spider/quotes_spider" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/test_01" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/test_02" isTestSource="false" />
+      <excludeFolder url="file://$MODULE_DIR$/.venv" />
+    </content>
+    <orderEntry type="jdk" jdkName="Python 3.13 (PythonProject)" jdkType="Python SDK" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>

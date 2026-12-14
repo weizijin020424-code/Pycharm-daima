@@ -1,0 +1,12 @@
+{'name': '小明', 'age': 21, 'stu_id': '001'}
+{'name': '小红', 'age': 22, 'stu_id': '002'}
+{'name': '小绿', 'age': 18, 'stu_id': '003'}
+{'name': '小橙', 'age': 18, 'stu_id': '004'}
+{'name': '小黄', 'age': 17, 'stu_id': '005'}
+{'name': '小青', 'age': 18, 'stu_id': '006'}
+{'name': '小蓝', 'age': 20, 'stu_id': '007'}
+{'name': '小紫', 'age': 19, 'stu_id': '008'}
+{'name': '小张', 'age': 20, 'stu_id': '009'}
+{'name': '张三', 'age': 18, 'stu_id': '001'}
+{'name': '李四', 'age': 20, 'stu_id': '002'}
+{'name': '王五', 'age': 19, 'stu_id': '003'}

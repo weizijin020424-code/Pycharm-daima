@@ -1,0 +1,613 @@
+{
+  "name": "冒险者",
+  "level": 1,
+  "exp": 0,
+  "next_exp": 100,
+  "hp": 97,
+  "max_hp": 100,
+  "mp": 50,
+  "max_mp": 50,
+  "base_attack": 15,
+  "base_defense": 5,
+  "gold": 500,
+  "inventory": [
+    {
+      "name": "古老钥匙",
+      "desc": "洞穴大门钥匙",
+      "type": "quest"
+    }
+  ],
+  "location": "forest_entrance",
+  "has_key": true,
+  "game_over": false,
+  "quest_moonflower": false,
+  "moonflower_count": 0,
+  "moonflower_done": false,
+  "quest_list": [],
+  "affection": {
+    "lina": 0,
+    "ella": 0,
+    "sella": 0
+  },
+  "heroine_confess": {
+    "lina": false,
+    "ella": false,
+    "sella": false
+  },
+  "companions": {
+    "toren": {
+      "name": "托伦",
+      "race": "矮人",
+      "role": "锻造师",
+      "base_hp": 70,
+      "base_atk": 12,
+      "base_def": 10,
+      "base_mp": 40,
+      "skill": "forge_strike",
+      "recruit_quest": "cave_iron",
+      "recruited": false,
+      "affection": 0,
+      "level": 1,
+      "exp": 0,
+      "current_hp": 70,
+      "current_mp": 40,
+      "equip": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "vino": {
+      "name": "薇诺",
+      "race": "半兽人",
+      "role": "斥候",
+      "base_hp": 65,
+      "base_atk": 14,
+      "base_def": 6,
+      "base_mp": 30,
+      "skill": "quick_shot",
+      "recruit_quest": "forest_hunt",
+      "recruited": false,
+      "affection": 0,
+      "level": 1,
+      "exp": 0,
+      "current_hp": 65,
+      "current_mp": 30,
+      "equip": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "mor": {
+      "name": "莫尔",
+      "race": "亡灵",
+      "role": "死灵学者",
+      "base_hp": 55,
+      "base_atk": 16,
+      "base_def": 4,
+      "base_mp": 60,
+      "skill": "shadow_bolt",
+      "recruit_quest": "ghost_library",
+      "recruited": false,
+      "affection": 0,
+      "level": 1,
+      "exp": 0,
+      "current_hp": 55,
+      "current_mp": 60,
+      "equip": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "fia": {
+      "name": "菲雅",
+      "race": "海精灵",
+      "role": "水系法师",
+      "base_hp": 50,
+      "base_atk": 18,
+      "base_def": 3,
+      "base_mp": 70,
+      "skill": "water_spike",
+      "recruit_quest": "river_spirit",
+      "recruited": false,
+      "affection": 0,
+      "level": 1,
+      "exp": 0,
+      "current_hp": 50,
+      "current_mp": 70,
+      "equip": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "karen": {
+      "name": "卡伦",
+      "race": "龙裔",
+      "role": "战士",
+      "base_hp": 90,
+      "base_atk": 20,
+      "base_def": 12,
+      "base_mp": 35,
+      "skill": "dragon_fury",
+      "recruit_quest": "dragon_egg",
+      "recruited": false,
+      "affection": 0,
+      "level": 1,
+      "exp": 0,
+      "current_hp": 90,
+      "current_mp": 35,
+      "equip": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "lulu": {
+      "name": "露露",
+      "race": "半身人",
+      "role": "盗贼",
+      "base_hp": 45,
+      "base_atk": 13,
+      "base_def": 5,
+      "base_mp": 45,
+      "skill": "backstab",
+      "recruit_quest": "treasure_box",
+      "recruited": false,
+      "affection": 0,
+      "level": 1,
+      "exp": 0,
+      "current_hp": 45,
+      "current_mp": 45,
+      "equip": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "thern": {
+      "name": "瑟恩",
+      "race": "树人",
+      "role": "德鲁伊",
+      "base_hp": 95,
+      "base_atk": 11,
+      "base_def": 14,
+      "base_mp": 55,
+      "skill": "nature_heal",
+      "recruit_quest": "save_tree",
+      "recruited": false,
+      "affection": 0,
+      "level": 1,
+      "exp": 0,
+      "current_hp": 95,
+      "current_mp": 55,
+      "equip": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "hill": {
+      "name": "希尔",
+      "race": "暗夜精灵",
+      "role": "刺客",
+      "base_hp": 48,
+      "base_atk": 22,
+      "base_def": 4,
+      "base_mp": 40,
+      "skill": "shadow_slash",
+      "recruit_quest": "night_assassin",
+      "recruited": false,
+      "affection": 0,
+      "level": 1,
+      "exp": 0,
+      "current_hp": 48,
+      "current_mp": 40,
+      "equip": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "grot": {
+      "name": "格罗特",
+      "race": "巨人",
+      "role": "守护者",
+      "base_hp": 130,
+      "base_atk": 16,
+      "base_def": 18,
+      "base_mp": 25,
+      "skill": "ground_slam",
+      "recruit_quest": "giant_trap",
+      "recruited": false,
+      "affection": 0,
+      "level": 1,
+      "exp": 0,
+      "current_hp": 130,
+      "current_mp": 25,
+      "equip": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "mia": {
+      "name": "米娅",
+      "race": "翼人",
+      "role": "弓手",
+      "base_hp": 52,
+      "base_atk": 19,
+      "base_def": 5,
+      "base_mp": 35,
+      "skill": "sky_arrow",
+      "recruit_quest": "sky_bird",
+      "recruited": false,
+      "affection": 0,
+      "level": 1,
+      "exp": 0,
+      "current_hp": 52,
+      "current_mp": 35,
+      "equip": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "zex": {
+      "name": "泽克斯",
+      "race": "恶魔",
+      "role": "契约者",
+      "base_hp": 60,
+      "base_atk": 21,
+      "base_def": 6,
+      "base_mp": 65,
+      "skill": "demon_fire",
+      "recruit_quest": "demon_pact",
+      "recruited": false,
+      "affection": 0,
+      "level": 1,
+      "exp": 0,
+      "current_hp": 60,
+      "current_mp": 65,
+      "equip": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "nora": {
+      "name": "诺拉",
+      "race": "天使",
+      "role": "圣疗师",
+      "base_hp": 58,
+      "base_atk": 10,
+      "base_def": 7,
+      "base_mp": 75,
+      "skill": "holy_heal",
+      "recruit_quest": "holy_trial",
+      "recruited": false,
+      "affection": 0,
+      "level": 1,
+      "exp": 0,
+      "current_hp": 58,
+      "current_mp": 75,
+      "equip": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "drake": {
+      "name": "德雷克",
+      "race": "远古龙族",
+      "role": "龙法师",
+      "base_hp": 160,
+      "base_atk": 28,
+      "base_def": 15,
+      "base_mp": 90,
+      "skill": "dragon_breath",
+      "recruit_quest": "dragon_peace",
+      "recruited": false,
+      "affection": 0,
+      "level": 1,
+      "exp": 0,
+      "current_hp": 160,
+      "current_mp": 90,
+      "equip": {
+        "weapon": null,
+        "armor": null
+      }
+    }
+  },
+  "heroines": {
+    "lina": {
+      "name": "莉娜",
+      "role": "青梅竹马·料理师",
+      "race": "人类",
+      "base_hp": 75,
+      "base_atk": 14,
+      "base_def": 7,
+      "base_mp": 40,
+      "level": 1,
+      "exp": 0,
+      "in_team": false,
+      "skill": "lina_slash",
+      "fav": "sweet_cake",
+      "buff_desc": "使用道具时恢复量+好感/10",
+      "lines": {
+        "low": [
+          "今天也要好好吃饭呀。",
+          "你回来啦！"
+        ],
+        "mid": [
+          "看到你平安归来，我就放心了。",
+          "我做了新的甜点。"
+        ],
+        "high": [
+          "你的梦想，就是我的梦想。",
+          "我一直陪着你。"
+        ]
+      },
+      "current_hp": 75,
+      "current_mp": 40,
+      "equip": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "ella": {
+      "name": "艾拉",
+      "role": "精灵·草药师",
+      "race": "精灵",
+      "base_hp": 60,
+      "base_atk": 20,
+      "base_def": 4,
+      "base_mp": 70,
+      "level": 1,
+      "exp": 0,
+      "in_team": false,
+      "skill": "ella_heal",
+      "fav": "moonlight_flower",
+      "buff_desc": "治愈术效果+好感/10",
+      "lines": {
+        "low": [
+          "你的伤要好好处理。",
+          "森林的草药能疗伤。"
+        ],
+        "mid": [
+          "和你旅行，我看见了不一样的风景。",
+          "月光花在满月会发光。"
+        ],
+        "high": [
+          "我总会不自觉想起你。",
+          "这里就是我的归宿。"
+        ]
+      },
+      "current_hp": 60,
+      "current_mp": 70,
+      "equip": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "sella": {
+      "name": "塞拉",
+      "role": "女骑士",
+      "race": "人类",
+      "base_hp": 90,
+      "base_atk": 22,
+      "base_def": 12,
+      "base_mp": 30,
+      "level": 1,
+      "exp": 0,
+      "in_team": false,
+      "skill": "sella_strike",
+      "fav": "practice_sword",
+      "buff_desc": "主角攻击+好感/20",
+      "lines": {
+        "low": [
+          "要切磋剑术吗？",
+          "把后背交给我。"
+        ],
+        "mid": [
+          "你的成长我看在眼里。",
+          "并肩作战很安心。"
+        ],
+        "high": [
+          "我的剑，愿为你而挥。",
+          "陪你走到最后。"
+        ]
+      },
+      "current_hp": 90,
+      "current_mp": 30,
+      "equip": {
+        "weapon": null,
+        "armor": null
+      }
+    }
+  },
+  "team": [],
+  "owned_clothes": [],
+  "wearing": {
+    "player": null,
+    "lina": null,
+    "ella": null,
+    "sella": null
+  },
+  "equip": {
+    "weapon": null,
+    "armor": null
+  },
+  "skills": [
+    "power_strike",
+    "heal"
+  ],
+  "cave_unlock": false,
+  "ruin_unlock": false,
+  "snow_unlock": false,
+  "harbor_unlock": false,
+  "graveyard_unlock": false,
+  "dragon_unlock": false,
+  "have_iron_ore": false,
+  "extension_version": 2,
+  "world_unlocked": [
+    "forest_entrance",
+    "village"
+  ],
+  "kill_counts": {
+    "slime": 0,
+    "wolf": 0,
+    "mushroom": 0,
+    "forest_spider": 0,
+    "goblin": 0,
+    "cave_bat": 0,
+    "stone_golem": 0,
+    "mine_worm": 0,
+    "skeleton": 0,
+    "ghost": 0,
+    "ruin_guard": 0,
+    "curse_mage": 0,
+    "snow_wolf": 0,
+    "frost_troll": 0,
+    "snow_yeti": 0,
+    "ice_element": 0,
+    "pirate": 0,
+    "sea_serpent": 0,
+    "crab_monster": 0,
+    "zombie": 0,
+    "wraith": 0,
+    "bone_mage": 0,
+    "death_herald": 0,
+    "hell_hound": 0,
+    "dragon_guard": 0,
+    "black_dragon": 0,
+    "demon": 0
+  },
+  "bestiary": {
+    "slime": {
+      "seen": 1,
+      "kills": 0
+    },
+    "wolf": {
+      "seen": 0,
+      "kills": 0
+    },
+    "mushroom": {
+      "seen": 0,
+      "kills": 0
+    },
+    "forest_spider": {
+      "seen": 0,
+      "kills": 0
+    },
+    "goblin": {
+      "seen": 0,
+      "kills": 0
+    },
+    "cave_bat": {
+      "seen": 0,
+      "kills": 0
+    },
+    "stone_golem": {
+      "seen": 0,
+      "kills": 0
+    },
+    "mine_worm": {
+      "seen": 0,
+      "kills": 0
+    },
+    "skeleton": {
+      "seen": 0,
+      "kills": 0
+    },
+    "ghost": {
+      "seen": 0,
+      "kills": 0
+    },
+    "ruin_guard": {
+      "seen": 0,
+      "kills": 0
+    },
+    "curse_mage": {
+      "seen": 0,
+      "kills": 0
+    },
+    "snow_wolf": {
+      "seen": 0,
+      "kills": 0
+    },
+    "frost_troll": {
+      "seen": 0,
+      "kills": 0
+    },
+    "snow_yeti": {
+      "seen": 0,
+      "kills": 0
+    },
+    "ice_element": {
+      "seen": 0,
+      "kills": 0
+    },
+    "pirate": {
+      "seen": 0,
+      "kills": 0
+    },
+    "sea_serpent": {
+      "seen": 0,
+      "kills": 0
+    },
+    "crab_monster": {
+      "seen": 0,
+      "kills": 0
+    },
+    "zombie": {
+      "seen": 0,
+      "kills": 0
+    },
+    "wraith": {
+      "seen": 0,
+      "kills": 0
+    },
+    "bone_mage": {
+      "seen": 0,
+      "kills": 0
+    },
+    "death_herald": {
+      "seen": 0,
+      "kills": 0
+    },
+    "hell_hound": {
+      "seen": 0,
+      "kills": 0
+    },
+    "dragon_guard": {
+      "seen": 0,
+      "kills": 0
+    },
+    "black_dragon": {
+      "seen": 0,
+      "kills": 0
+    },
+    "demon": {
+      "seen": 0,
+      "kills": 0
+    }
+  },
+  "quest_progress": {
+    "moonflower": 0,
+    "slime_hunt": 0,
+    "wolf_hunt": 0,
+    "ore_gather": 0,
+    "boss_trial": 0,
+    "dragon_slayer": 0
+  },
+  "quest_claimed": [],
+  "equipment_upgrade": {},
+  "equipment_affixes": {},
+  "home_level": 1,
+  "home_materials": 0,
+  "home_meals": 0,
+  "home_last_rest": 0,
+  "companion_events": [],
+  "relationship_events": [],
+  "dungeons_cleared": [],
+  "achievements": [],
+  "title": "初来乍到",
+  "titles_unlocked": [
+    "初来乍到"
+  ],
+  "ending": "",
+  "battle_wins": 0,
+  "critical_hits": 0,
+  "status_effects": []
+}

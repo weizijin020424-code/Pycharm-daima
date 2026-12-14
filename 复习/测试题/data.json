@@ -1,0 +1,198 @@
+{
+    "books": {
+        "111": {
+            "title": "Python编程：从入门到实践",
+            "author": "Eric Matthes",
+            "total": 5,
+            "stock": 3
+        },
+        "222": {
+            "title": "C语言程序设计",
+            "author": "谭浩强",
+            "total": 2,
+            "stock": 1
+        },
+        "333": {
+            "title": "数据结构与算法",
+            "author": "王五",
+            "total": 1,
+            "stock": 0
+        },
+        "444": {
+            "title": "计算机网络：自顶向下方法",
+            "author": "James F. Kurose",
+            "total": 2,
+            "stock": 1
+        },
+        "555": {
+            "title": "软件工程导论",
+            "author": "张海藩",
+            "total": 5,
+            "stock": 4
+        },
+        "666": {
+            "title": "线性代数",
+            "author": "同济大学数学系",
+            "total": 2,
+            "stock": 2
+        }
+    },
+    "readers": {
+        "R001": {
+            "name": "李雷",
+            "class_name": "计科2301"
+        },
+        "R002": {
+            "name": "韩梅梅",
+            "class_name": "软工2302"
+        },
+        "R003": {
+            "name": "张强",
+            "class_name": "网工2303"
+        },
+        "R004": {
+            "name": "王芳",
+            "class_name": "计科2301"
+        },
+        "R005": {
+            "name": "赵雷",
+            "class_name": "大数据2301"
+        }
+    },
+    "records": [
+        {
+            "reader_id": "R001",
+            "isbn": "111",
+            "borrow_date": "2026-10-20",
+            "returned": false
+        },
+        {
+            "reader_id": "R005",
+            "isbn": "111",
+            "borrow_date": "2026-10-25",
+            "returned": false
+        },
+        {
+            "reader_id": "R003",
+            "isbn": "222",
+            "borrow_date": "2026-10-15",
+            "returned": false
+        },
+        {
+            "reader_id": "R004",
+            "isbn": "333",
+            "borrow_date": "2026-10-28",
+            "returned": false
+        },
+        {
+            "reader_id": "R001",
+            "isbn": "444",
+            "borrow_date": "2026-09-01",
+            "returned": false
+        },
+        {
+            "reader_id": "R005",
+            "isbn": "555",
+            "borrow_date": "2026-10-01",
+            "returned": false
+        },
+        {
+            "reader_id": "R002",
+            "isbn": "111",
+            "borrow_date": "2026-03-01",
+            "returned": true,
+            "return_date": "2026-03-20"
+        },
+        {
+            "reader_id": "R003",
+            "isbn": "111",
+            "borrow_date": "2026-04-01",
+            "returned": true,
+            "return_date": "2026-04-10"
+        },
+        {
+            "reader_id": "R004",
+            "isbn": "111",
+            "borrow_date": "2026-04-15",
+            "returned": true,
+            "return_date": "2026-04-25"
+        },
+        {
+            "reader_id": "R002",
+            "isbn": "555",
+            "borrow_date": "2026-02-01",
+            "returned": true,
+            "return_date": "2026-02-10"
+        },
+        {
+            "reader_id": "R005",
+            "isbn": "555",
+            "borrow_date": "2026-04-01",
+            "returned": true,
+            "return_date": "2026-04-05"
+        },
+        {
+            "reader_id": "R003",
+            "isbn": "555",
+            "borrow_date": "2026-04-10",
+            "returned": true,
+            "return_date": "2026-04-15"
+        },
+        {
+            "reader_id": "R001",
+            "isbn": "555",
+            "borrow_date": "2026-05-01",
+            "returned": true,
+            "return_date": "2026-05-10"
+        },
+        {
+            "reader_id": "R001",
+            "isbn": "222",
+            "borrow_date": "2026-03-10",
+            "returned": true,
+            "return_date": "2026-03-20"
+        },
+        {
+            "reader_id": "R004",
+            "isbn": "222",
+            "borrow_date": "2026-02-01",
+            "returned": true,
+            "return_date": "2026-02-10"
+        },
+        {
+            "reader_id": "R002",
+            "isbn": "222",
+            "borrow_date": "2026-06-01",
+            "returned": true,
+            "return_date": "2026-06-05"
+        },
+        {
+            "reader_id": "R002",
+            "isbn": "444",
+            "borrow_date": "2026-01-01",
+            "returned": true,
+            "return_date": "2026-01-10"
+        },
+        {
+            "reader_id": "R005",
+            "isbn": "444",
+            "borrow_date": "2026-07-01",
+            "returned": true,
+            "return_date": "2026-07-10"
+        },
+        {
+            "reader_id": "R003",
+            "isbn": "666",
+            "borrow_date": "2026-08-01",
+            "returned": true,
+            "return_date": "2026-08-10"
+        },
+        {
+            "reader_id": "R004",
+            "isbn": "666",
+            "borrow_date": "2026-08-15",
+            "returned": true,
+            "return_date": "2026-08-20"
+        }
+    ]
+}

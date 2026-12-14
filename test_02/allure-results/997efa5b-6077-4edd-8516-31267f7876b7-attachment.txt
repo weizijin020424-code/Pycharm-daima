@@ -1,0 +1,11 @@
+
+自动登陆成功，token:eyJhbGciOiJIUzUxMiJ9.eyJsb2dpb...
+创建课程成功，课程ID: 70193
+
+临时文件：C:\Users\癌鲲\AppData\Local\Temp\tmpkztiggos.png
+====== 实际的请求URL: https://kdtx-test.itheima.net/api/common/upload
+    上传成功，fileName=/profile/upload/2026/12/14/94308eb1-ec3c-40d3-b9b5-f7f59776a7e9.png
+====== 实际发出的请求体: b'{"contractNo": "HT1797219321767", "phone": "13897188788", "name": "\\u6d4b\\u8bd5\\u5ba2\\u6237", "subject": "6", "courseId": 70193, "fileName": "/profile/upload/2026/12/14/94308eb1-ec3c-40d3-b9b5-f7f59776a7e9.png", "channel": "0"}'
+    新增合同成功
+====== 实际的请求URL: https://kdtx-test.itheima.net/api/contract/list?phone=13897188788
+    验证通过：合同编号=HT1797219321767，客户=测试客户，文件=/profile/upload/2026/12/14/94308eb1-ec3c-40d3-b9b5-f7f59776a7e9.png

@@ -1,0 +1,9 @@
+
+自动登陆成功，token:eyJhbGciOiJIUzUxMiJ9.eyJsb2dpb...
+
+============================================================
+执行测试用例：TEST_COURSE_QUERY_003-按不存在的课程名称查询--无数据
+查询参数：{'name': '不存在的课程_xyz_888'}
+====== 实际的请求URL: https://kdtx-test.itheima.net/api/clues/course/list?name=%E4%B8%8D%E5%AD%98%E5%9C%A8%E7%9A%84%E8%AF%BE%E7%A8%8B_xyz_888
+响应数据：{'total': 0, 'rows': [], 'code': 200, 'msg': '查询成功'}
+✅ 用例 TEST_COURSE_QUERY_003 通过!
